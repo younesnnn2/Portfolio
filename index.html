@@ -9,6 +9,10 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
   <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
     html, body, h1, h2, h3, h4, h5, h6 {
       font-family: "Roboto", sans-serif;
     }
@@ -133,20 +137,18 @@
 
   <div class="w3-content w3-margin-top" style="max-width:1300px;">
 
-   
     <div class="w3-container">
       <div class="top-stage-bar">
         <h1>Younes Nader - Recherche de stage BTS SIO</h1>
-        <p>Étudiant en BTS SIO à Béziers, je cherche un stage pour pratiquer en développement, systèmes et réseaux.</p>
+        <p>Étudiant en BTS SIO au lycée Marc Bloch de Sérignan, je cherche un stage pour pratiquer en développement, systèmes et réseaux.</p>
         <a href="https://mail.google.com/mail/?view=cm&fs=1&to=younes.nader041006@gmail.com&su=Stage%20BTS%20SIO" target="_blank" rel="noopener" class="btn-gmail">
           Me contacter via Gmail
         </a>
-        <a href="#projets" class="btn-projets">Mes projets</a>
+        <a href="#projets" id="btn-mes-projets" class="btn-projets">Mes projets</a>
       </div>
     </div>
 
     <div class="w3-row-padding">
-    
       <div class="w3-third">
         <div class="w3-white w3-text-grey w3-card-4">
           <div class="w3-display-container">
@@ -204,7 +206,6 @@
         </div>
         <br>
 
-       
         <div class="w3-white w3-text-grey w3-card-4 w3-container w3-padding-16">
           <h3 class="w3-text-grey"><i class="fa fa-search fa-fw w3-margin-right w3-text-teal"></i>Infos Stage</h3>
           <ul class="stage-info-list">
@@ -228,7 +229,6 @@
         <br>
       </div>
 
-  
       <div class="w3-twothird">
         <div class="w3-container w3-card w3-white w3-margin-bottom">
           <h2 class="w3-text-grey w3-padding-16"><i class="fa fa-graduation-cap fa-fw w3-margin-right w3-xxlarge w3-text-teal"></i>Formation</h2>
@@ -265,7 +265,6 @@
 
           <h2 id="projets" class="w3-text-grey w3-padding-16"><i class="fa fa-suitcase fa-fw w3-margin-right w3-xxlarge w3-text-teal"></i>Projet</h2>
 
-        
           <div class="w3-container w3-margin-bottom">
             <div class="project-header">
               <h5>Arduino</h5>
@@ -284,7 +283,6 @@
             <hr>
           </div>
 
-        
           <div class="w3-container w3-margin-bottom">
             <div class="project-header">
               <h5>Site Web</h5>
@@ -305,7 +303,6 @@
             <hr>
           </div>
 
-         
           <div class="w3-container w3-padding-bottom">
             <div class="project-header">
               <h5>Parking Automatique</h5>
@@ -324,5 +321,40 @@
     <a href="https://www.instagram.com/y0unes_ndr?igsh=MW80NHVveGJteW1kaA%3D%3D&utm_source=qr" target="_blank" rel="noopener"><i class="fa fa-instagram w3-hover-opacity"></i></a>
   </footer>
 
+  <script>
+    const btnProjets = document.getElementById("btn-mes-projets");
+    const cibleProjets = document.getElementById("projets");
+
+    if (btnProjets && cibleProjets) {
+      btnProjets.addEventListener("click", function (e) {
+        e.preventDefault();
+
+        const startY = window.scrollY;
+        const targetY = cibleProjets.getBoundingClientRect().top + window.scrollY - 16;
+        const distance = targetY - startY;
+        const duration = 800;
+        let startTime = null;
+
+        function easeInOutQuad(t) {
+          return t < 0.5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2;
+        }
+
+        function step(currentTime) {
+          if (!startTime) startTime = currentTime;
+          const elapsed = currentTime - startTime;
+          const progress = Math.min(elapsed / duration, 1);
+          window.scrollTo(0, startY + distance * easeInOutQuad(progress));
+
+          if (elapsed < duration) {
+            requestAnimationFrame(step);
+          }
+        }
+
+        requestAnimationFrame(step);
+      });
+    }
+  </script>
+
 </body>
+</html>
 </html>
