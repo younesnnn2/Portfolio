@@ -45,6 +45,7 @@
       text-decoration: none;
       font-weight: bold;
       margin-right: 8px;
+      margin-bottom: 6px;
     }
 
     .btn-gmail:hover {
@@ -59,6 +60,8 @@
       border-radius: 4px;
       text-decoration: none;
       border: 1px solid rgba(255, 255, 255, 0.5);
+      margin-right: 8px;
+      margin-bottom: 6px;
     }
 
     .btn-projets:hover {
@@ -131,24 +134,76 @@
       font-weight: 500;
       margin: 3px 2px;
     }
+
+    /* Style des cartes PDF dans la colonne de gauche */
+    .doc-item {
+      background-color: #f7fafa;
+      border: 1px solid #dfecec;
+      border-radius: 6px;
+      padding: 12px;
+      margin-bottom: 10px;
+    }
+
+    .doc-item p {
+      margin: 0 0 8px 0;
+      font-weight: 600;
+      color: #263238;
+    }
+
+    .doc-actions {
+      display: flex;
+      gap: 8px;
+    }
+
+    .doc-actions a {
+      flex: 1;
+      text-align: center;
+      padding: 6px 10px;
+      border-radius: 4px;
+      text-decoration: none;
+      font-size: 13.5px;
+      font-weight: 600;
+    }
+
+    .btn-doc-view {
+      background-color: #009688;
+      color: white;
+    }
+
+    .btn-doc-view:hover {
+      background-color: #00796b;
+    }
+
+    .btn-doc-dl {
+      background-color: white;
+      color: #00796b;
+      border: 1px solid #009688;
+    }
+
+    .btn-doc-dl:hover {
+      background-color: #e0f2f1;
+    }
   </style>
 </head>
 <body class="w3-light-blue">
 
   <div class="w3-content w3-margin-top" style="max-width:1300px;">
 
+    <!-- BANNIÈRE RECHERCHE DE STAGE -->
     <div class="w3-container">
       <div class="top-stage-bar">
         <h1>Younes Nader - Recherche de stage BTS SIO</h1>
-        <p>Étudiant en BTS SIO au lycée Marc Bloch de Sérignan, je cherche un stage pour pratiquer en développement, systèmes et réseaux.</p>
+        <p>Étudiant en BTS SIO à Béziers, je cherche un stage pour pratiquer en développement, systèmes et réseaux.</p>
         <a href="https://mail.google.com/mail/?view=cm&fs=1&to=younes.nader041006@gmail.com&su=Stage%20BTS%20SIO" target="_blank" rel="noopener" class="btn-gmail">
           Me contacter via Gmail
         </a>
         <a href="#projets" id="btn-mes-projets" class="btn-projets">Mes projets</a>
+        <a href="#documents-candidature" id="btn-mes-docs" class="btn-projets">Consulter mon CV et ma lettre de motivation</a>
       </div>
     </div>
 
     <div class="w3-row-padding">
+      <!-- COLONNE GAUCHE -->
       <div class="w3-third">
         <div class="w3-white w3-text-grey w3-card-4">
           <div class="w3-display-container">
@@ -206,6 +261,29 @@
         </div>
         <br>
 
+        <!-- BLOC CV ET LETTRE DE MOTIVATION (PDF) -->
+        <div id="documents-candidature" class="w3-white w3-text-grey w3-card-4 w3-container w3-padding-16">
+          <h3 class="w3-text-grey"><i class="fa fa-file-pdf-o fa-fw w3-margin-right w3-text-teal"></i>CV &amp; Lettre de motivation</h3>
+
+          <div class="doc-item">
+            <p><i class="fa fa-file-text-o fa-fw w3-margin-right w3-text-teal"></i>Mon CV (PDF)</p>
+            <div class="doc-actions">
+              <a href="Cv de Younes Nader (2).pdf" target="_blank" rel="noopener" class="btn-doc-view">Consulter</a>
+              <a href="Cv de Younes Nader (2).pdf" download class="btn-doc-dl">Télécharger</a>
+            </div>
+          </div>
+
+          <div class="doc-item" style="margin-bottom: 0;">
+            <p><i class="fa fa-envelope-open-o fa-fw w3-margin-right w3-text-teal"></i>Lettre de motivation (PDF)</p>
+            <div class="doc-actions">
+              <a href="lettre de motivation.pdf" target="_blank" rel="noopener" class="btn-doc-view">Consulter</a>
+              <a href="lettre de motivation.pdf" download class="btn-doc-dl">Télécharger</a>
+            </div>
+          </div>
+        </div>
+        <br>
+
+        <!-- BLOC INFOS STAGE -->
         <div class="w3-white w3-text-grey w3-card-4 w3-container w3-padding-16">
           <h3 class="w3-text-grey"><i class="fa fa-search fa-fw w3-margin-right w3-text-teal"></i>Infos Stage</h3>
           <ul class="stage-info-list">
@@ -229,15 +307,16 @@
         <br>
       </div>
 
+      <!-- COLONNE DROITE -->
       <div class="w3-twothird">
         <div class="w3-container w3-card w3-white w3-margin-bottom">
           <h2 class="w3-text-grey w3-padding-16"><i class="fa fa-graduation-cap fa-fw w3-margin-right w3-xxlarge w3-text-teal"></i>Formation</h2>
           <div class="w3-container w3-padding-bottom">
             <p>
-              - Bac STI2D SIN<br>
-              - BUT Informatique (1 Semestre)<br>
-              - BTS CPI 1 (1 Semestre)<br>
-              - BTS SIO 1 (actuellement)
+- Bac STI2D SIN<br>
+- BUT Informatique (1 Semestre)<br>
+- BTS CPI 1 (1 Semestre)<br>
+- BTS SIO 1 (actuellement)
             </p>
           </div>
         </div>
@@ -246,10 +325,10 @@
           <h2 class="w3-text-grey w3-padding-16"><i class="fa fa-code fa-fw w3-margin-right w3-xxlarge w3-text-teal"></i>Langages Informatiques</h2>
           <div class="w3-container w3-padding-bottom">
             <p>
-              - HTML, CSS<br>
-              - C++<br>
-              - Arduino<br>
-              - Scratch
+- HTML, CSS<br>
+- C++<br>
+- Arduino<br>
+- Scratch
             </p>
           </div>
 
@@ -322,39 +401,52 @@
   </footer>
 
   <script>
+    function glisserVers(cible) {
+      if (!cible) return;
+      const startY = window.scrollY;
+      const targetY = cible.getBoundingClientRect().top + window.scrollY - 16;
+      const distance = targetY - startY;
+      const duration = 800;
+      let startTime = null;
+
+      function easeInOutQuad(t) {
+        return t < 0.5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2;
+      }
+
+      function step(currentTime) {
+        if (!startTime) startTime = currentTime;
+        const elapsed = currentTime - startTime;
+        const progress = Math.min(elapsed / duration, 1);
+        window.scrollTo(0, startY + distance * easeInOutQuad(progress));
+
+        if (elapsed < duration) {
+          requestAnimationFrame(step);
+        }
+      }
+
+      requestAnimationFrame(step);
+    }
+
     const btnProjets = document.getElementById("btn-mes-projets");
     const cibleProjets = document.getElementById("projets");
 
     if (btnProjets && cibleProjets) {
       btnProjets.addEventListener("click", function (e) {
         e.preventDefault();
+        glisserVers(cibleProjets);
+      });
+    }
 
-        const startY = window.scrollY;
-        const targetY = cibleProjets.getBoundingClientRect().top + window.scrollY - 16;
-        const distance = targetY - startY;
-        const duration = 800;
-        let startTime = null;
+    const btnDocs = document.getElementById("btn-mes-docs");
+    const cibleDocs = document.getElementById("documents-candidature");
 
-        function easeInOutQuad(t) {
-          return t < 0.5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2;
-        }
-
-        function step(currentTime) {
-          if (!startTime) startTime = currentTime;
-          const elapsed = currentTime - startTime;
-          const progress = Math.min(elapsed / duration, 1);
-          window.scrollTo(0, startY + distance * easeInOutQuad(progress));
-
-          if (elapsed < duration) {
-            requestAnimationFrame(step);
-          }
-        }
-
-        requestAnimationFrame(step);
+    if (btnDocs && cibleDocs) {
+      btnDocs.addEventListener("click", function (e) {
+        e.preventDefault();
+        glisserVers(cibleDocs);
       });
     }
   </script>
 
 </body>
-</html>
 </html>
