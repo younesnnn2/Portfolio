@@ -108,6 +108,51 @@
       border-radius: 4px;
     }
 
+    .certif-imgs {
+      display: flex;
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    .certif-card {
+      width: 50%;
+      background-color: #f9fbfc;
+      border: 1px solid #e0ecec;
+      border-radius: 6px;
+      padding: 8px;
+    }
+
+    .certif-card img {
+      width: 100%;
+      height: 170px;
+      object-fit: cover;
+      border-radius: 4px;
+      display: block;
+    }
+
+    .certif-caption {
+      margin-top: 8px;
+      font-size: 14px;
+      font-weight: 600;
+      color: #263238;
+    }
+
+    .certif-sub {
+      font-size: 13px;
+      color: #00796b;
+      margin-top: 2px;
+    }
+
+    @media (max-width: 600px) {
+      .certif-imgs {
+        flex-direction: column;
+      }
+
+      .certif-card {
+        width: 100%;
+      }
+    }
+
     .stage-info-list {
       list-style: none;
       padding: 0;
@@ -313,10 +358,10 @@
           <h2 class="w3-text-grey w3-padding-16"><i class="fa fa-graduation-cap fa-fw w3-margin-right w3-xxlarge w3-text-teal"></i>Formation</h2>
           <div class="w3-container w3-padding-bottom">
             <p>
-              - Bac STI2D SIN<br>
-              - BUT Informatique (1 Semestre)<br>
-              - BTS CPI 1 (1 Semestre)<br>
-              - BTS SIO 1 (actuellement)
+- Bac STI2D SIN<br>
+- BUT Informatique (1 Semestre)<br>
+- BTS CPI 1 (1 Semestre)<br>
+- BTS SIO 1 (actuellement)
             </p>
           </div>
         </div>
@@ -325,10 +370,12 @@
           <h2 class="w3-text-grey w3-padding-16"><i class="fa fa-code fa-fw w3-margin-right w3-xxlarge w3-text-teal"></i>Langages Informatiques</h2>
           <div class="w3-container w3-padding-bottom">
             <p>
-              - HTML, CSS<br>
-              - C++<br>
-              - Arduino<br>
-              - Scratch
+- HTML, CSS<br>
+- C++<br>
+- Arduino<br>
+- Scratch<br>
+-JavaScript<br>
+-Python
             </p>
           </div>
 
@@ -389,6 +436,27 @@
             </div>
             <p><a href="https://younesnnn2.github.io/Parking-Automatique/" target="_blank" rel="noopener">Parking Automatique</a> est un projet où on est une start-up qui a créé un mini parking autonome. Notre système gère les voitures tout seul : plus besoin de chercher une place, tout est optimisé automatiquement. C’est compact, intelligent, et parfait pour les villes où l’espace manque.
             On a voulu rendre le stationnement plus simple, plus rapide et plus fluide. Ce projet est accompagné de son site web qui permet de présenter l'entièreté du projet.</p>
+          </div>
+
+          <!-- CERTIFICATIONS -->
+          <h2 id="certifications" class="w3-text-grey w3-padding-16"><i class="fa fa-certificate fa-fw w3-margin-right w3-xxlarge w3-text-teal"></i>Certifications</h2>
+          <div class="w3-container w3-padding-bottom">
+            <div class="project-header">
+              <h5>Développement</h5>
+              <span class="project-date"><i class="fa fa-check-circle fa-fw w3-margin-right"></i>Cours terminés</span>
+            </div>
+            <div class="certif-imgs">
+              <div class="certif-card">
+                <img src="Capture d'écran 2026-12-03 162326.png" alt="Cours terminé : Apprenez à programmer avec JavaScript">
+                <div class="certif-caption">Apprenez à programmer avec JavaScript</div>
+                <div class="certif-sub">Cours terminé • Démarré le 3 déc. 2026</div>
+              </div>
+              <div class="certif-card">
+                <img src="Capture d'écran 2026-12-03 163627.png" alt="Cours terminé : Apprenez les bases du langage Python">
+                <div class="certif-caption">Apprenez les bases du langage Python</div>
+                <div class="certif-sub">Cours terminé • Démarré le 3 déc. 2026</div>
+              </div>
+            </div>
           </div>
         </div>
       </div>
